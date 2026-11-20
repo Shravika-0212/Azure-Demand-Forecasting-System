@@ -1,5 +1,5 @@
 import React, { useMemo, useState, useEffect } from "react";
-import ForecastVisualizations from "../components/ForecastVisualizations";
+import ForecastVisualizations from "../components/forecastvisualizations";
 import api from "../api";
 import {
   ResponsiveContainer,
